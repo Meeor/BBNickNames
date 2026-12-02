@@ -1,0 +1,34 @@
+name: BBNickNames
+version: ${version}
+main: kr.meeor.nickname.server.NicknamePlugin
+api-version: '${apiVersion}'
+author: meeor
+commands:
+  nick:
+    description: BBNickNames command
+    usage: /nick
+    aliases:
+      - 닉
+permissions:
+  bbnicknames.*:
+    description: Grants every BBNickNames permission
+    default: op
+    children:
+      bbnicknames.admin: true
+      bbnicknames.set: true
+      bbnicknames.prefix: true
+      bbnicknames.status: true
+      bbnicknames.style: true
+      bbnicknames.reload: true
+  bbnicknames.admin:
+    default: op
+  bbnicknames.set:
+    default: op
+  bbnicknames.prefix:
+    default: op
+  bbnicknames.status:
+    default: op
+  bbnicknames.style:
+    default: op
+  bbnicknames.reload:
+    default: op

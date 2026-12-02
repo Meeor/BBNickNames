@@ -1,0 +1,9 @@
+/dist/
+build/
+.gradle/
+.idea/
+.agents/
+.codex/
+run/
+__pycache__/
+*.log

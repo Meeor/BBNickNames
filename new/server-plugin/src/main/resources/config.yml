@@ -1,0 +1,57 @@
+debug: false
+
+client-render:
+  enabled: true
+  required: true
+  vertical-offset: 0.0
+  default-color: white
+  self-visible: false
+
+mod-check:
+  enabled: true
+  action: "kick"
+  timeout-ticks: 600
+  probe-interval-ticks: 20
+  expected-mod-version: "1.0.0"
+  kick-message: "전용 클라이언트 모드가 필요합니다. 런처에서 최신 모드 구성을 적용한 뒤 다시 접속해주세요."
+  protocol-mismatch-message: "전용 클라이언트 모드의 프로토콜 버전이 서버와 맞지 않습니다. 런처에서 최신 모드 구성을 적용한 뒤 다시 접속해주세요."
+  mod-version-mismatch-message: "전용 클라이언트 모드 버전이 서버와 맞지 않습니다. 런처에서 최신 모드 구성을 적용한 뒤 다시 접속해주세요."
+
+protocol:
+  channel: "bbnicknames:main"
+  version: 7
+
+vanilla-name-tag:
+  hide-mode: "scoreboard-team"
+  team-name: "bbnick"
+
+text:
+  newline-escape: "\\n"
+  min-visible-length: 1
+  max-visible-length: 32
+  nickname-max-lines: 3
+  prefix-max-lines: 2
+  status-max-lines: 2
+  allow-section-sign: false
+
+overhead:
+  prefix-nickname-separator: " "
+
+tab:
+  enabled: true
+  # Raw \n is always flattened to one space. This separates prefix/nickname/status sections only.
+  line-separator: " "
+
+chat:
+  enabled: true
+  # Raw \n is always flattened to one space. This separates prefix/nickname/status sections only.
+  line-separator: " "
+
+npc-change:
+  max-successful-changes: 1
+
+npc:
+  display-name: "닉네임 변경"
+
+external-sources:
+  remove-on-plugin-disable: true

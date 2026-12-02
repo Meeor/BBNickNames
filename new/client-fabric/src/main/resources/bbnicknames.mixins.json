@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "kr.meeor.nickname.client.mixin",
+  "compatibilityLevel": "JAVA_${java_version}",
+  "client": [
+    ${mixin_classes}
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

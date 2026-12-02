@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "kr.meeor.nickname.fabric.server.mixin",
+  "compatibilityLevel": "JAVA_${java_version}",
+  "server": ["PlayerListMixin", "ServerPlayerMixin"],
+  "injectors": {"defaultRequire": 1}
+}

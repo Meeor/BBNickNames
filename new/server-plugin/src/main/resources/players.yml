@@ -1,0 +1,21 @@
+players: {}
+
+# 저장 형식 예시:
+# players:
+#   00000000-0000-0000-0000-000000000000:
+#     last-known-minecraft-name: Meeor
+#     nickname: "미오르"
+#     prefix: null
+#     status: null
+#     prefix-sources:
+#       SomePlugin: "&7[VIP]"
+#     status-sources:
+#       SomePlugin: "&aLIVE"
+#     overhead-enabled: true
+#     tab-enabled: true
+#     chat-enabled: true
+#     color-mode: NONE
+#     style-color-rgb: null
+#     animation-mode: NONE
+#     animation: {}
+#     revision: 1
